@@ -37,7 +37,7 @@ Download and prepare the dataset with `python scripts/prepare_data.py`. Raw and 
 
 ## Project Status
 
-Day 1 — Environment, repository structure, and dataset setup.
+Day 2 complete — Dataset quality and demand patterns explored in `notebooks/01_data_exploration.ipynb`.
 
 ## Disclaimer
 
