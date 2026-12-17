@@ -37,7 +37,13 @@ Download and prepare the dataset with `python scripts/prepare_data.py`. Raw and 
 
 ## Project Status
 
-Day 2 complete — Dataset quality and demand patterns explored in `notebooks/01_data_exploration.ipynb`.
+Days 2–4 complete:
+
+- Day 2: Dataset quality and demand patterns in `notebooks/01_data_exploration.ipynb`.
+- Day 3: Time-aware feature engineering and chronological train/validation/test split in `notebooks/02_feature_engineering.ipynb`.
+- Day 4: Seasonal-naive and Random Forest forecasting baselines with validation-based model selection and held-out test evaluation in `notebooks/03_baseline_forecasting.ipynb`.
+
+Run the notebooks in order from the repository root after preparing the dataset with `python scripts/prepare_data.py`.
 
 ## Disclaimer
 
