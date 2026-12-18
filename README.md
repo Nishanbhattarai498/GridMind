@@ -43,6 +43,8 @@ Days 2–4 complete:
 - Day 3: Time-aware feature engineering and chronological train/validation/test split in `notebooks/02_feature_engineering.ipynb`.
 - Day 4: Seasonal-naive and Random Forest forecasting baselines with validation-based model selection and held-out test evaluation in `notebooks/03_baseline_forecasting.ipynb`.
 
+Day 5: Compare XGBoost with the Day 4 seasonal-naive and Random Forest baselines, and measure errors during high-demand hours, in `notebooks/04_boosting_and_peak_errors.ipynb`.
+
 Run the notebooks in order from the repository root after preparing the dataset with `python scripts/prepare_data.py`.
 
 ## Disclaimer
